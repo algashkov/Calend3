@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-background: #131314;
+  --color-surface: #1e1f20;
+  --color-surface-variant: #2b2c2e;
+  --color-primary: #8ab4f8;
+  --color-secondary: #c2e7ff;
+  --color-on-primary: #000000;
+  --color-on-secondary: #000000;
+  --color-primary-foreground: #000000;
+  --color-secondary-foreground: #000000;
+  --color-on-background: #e3e3e3;
+  --color-on-surface: #e3e3e3;
+  --color-on-surface-variant: #c4c7c5;
+  --color-outline: #444746;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background antialiased;
+    font-feature-settings: "ss01", "ss02", "cv01", "cv02";
+  }
+}
+
+.glass-panel {
+  @apply bg-surface/80 backdrop-blur-xl border border-outline/30;
+}
+
+.material-card {
+  @apply bg-surface rounded-[28px] border border-outline/20 transition-all duration-300;
+}
+
+.material-card:hover {
+  @apply border-outline/40 shadow-lg shadow-black/20;
+}
+
+.gemini-gradient {
+  background: linear-gradient(90deg, #4285f4, #9b72cb, #d96570);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
